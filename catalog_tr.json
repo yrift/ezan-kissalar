@@ -1,3 +1,222 @@
 {
-  "stories": []
+  "stories": [
+    {
+      "id": "yari-yolda",
+      "title": "Yarı Yolda",
+      "hook": "Yüz kişiyi öldürmüştü. Tövbe etmek için yola çıktı ve yarı yolda öldü.",
+      "source": "Buhârî, Enbiyâ 54; Müslim, Tevbe 46",
+      "paragraphs": [
+        "Hz. Peygamber (s.a.s.) eski zamanlarda yaşamış bir adamı anlattı.",
+        "Adam doksan dokuz kişiyi öldürmüştü. Bir gün, yeryüzünün en bilgili insanının kim olduğunu sordu. Ona bir rahibi gösterdiler.",
+        "Rahibe gitti. “Doksan dokuz kişi öldürdüm. Benim için tövbe var mı?” diye sordu. Rahip, “Hayır” dedi. Adam onu da öldürdü ve sayıyı yüze tamamladı.",
+        "Sonra yine sordu. Bu defa ona bir âlimi gösterdiler.",
+        "Âlime gitti. “Yüz kişi öldürdüm. Benim için tövbe var mı?” diye sordu. Âlim, “Evet” dedi. “Seninle tövbenin arasına kim girebilir? Şu beldeye git. Orada Allah'a kulluk eden insanlar var. Sen de onlarla birlikte kulluk et. Kendi memleketine dönme; orası kötü bir yer.”",
+        "Adam yola çıktı. Yolun yarısına geldiğinde ölüm ona yetişti.",
+        "Rahmet melekleriyle azap melekleri onun hakkında anlaşamadı. Rahmet melekleri, “O, tövbe etmiş olarak ve kalbiyle Allah'a yönelerek geldi” dedi. Azap melekleri, “O, hiç iyilik yapmadı” dedi.",
+        "Yanlarına insan suretinde bir melek geldi. Onu aralarında hakem yaptılar. Melek, “İki yerin arasını ölçün” dedi. “Hangisine daha yakınsa o taraftandır.”",
+        "Ölçtüler. Adamı gitmek istediği yere daha yakın buldular. Onu rahmet melekleri aldı."
+      ],
+      "lesson": "Adam varmak istediği yere varamadı. Oradaki insanlarla bir gün bile geçirmedi. Elinde yalnızca o yöne doğru yürüdüğü yol vardı ve hesabı o yola göre görüldü.",
+      "audio": "https://yrift.github.io/ezan-kissalar/audio/yari-yolda.m4a",
+      "audioSeconds": 105
+    },
+    {
+      "id": "denize-birakilan-borc",
+      "title": "Denize Bırakılan Borç",
+      "hook": "Gemi bulamadı. Bin dinarı bir odunun içine koyup denize bıraktı.",
+      "source": "Buhârî, Kefâlet 1",
+      "paragraphs": [
+        "Hz. Peygamber (s.a.s.) İsrâiloğulları'ndan iki adamı anlattı.",
+        "Biri ötekinden bin dinar borç istedi. Borç verecek olan, “Bana şahitler getir” dedi. Adam, “Şahit olarak Allah yeter” dedi. “Öyleyse bir kefil getir” dedi. Adam, “Kefil olarak Allah yeter” dedi. Öteki, “Doğru söyledin” dedi ve parayı belli bir süre için verdi.",
+        "Borçlu denize açıldı ve işini gördü. Süre dolarken geri dönmek için bir gemi aradı. Bulamadı.",
+        "Bir odun aldı ve içini oydu. Bin dinarı, alacaklısına yazdığı bir mektupla birlikte içine yerleştirdi. Oyuğun ağzını kapattı ve odunu deniz kıyısına getirdi.",
+        "Şöyle dedi: “Allah'ım, sen biliyorsun, ben falancadan bin dinar borç aldım. Benden kefil istedi, ‘Kefil olarak Allah yeter’ dedim, sana razı oldu. Şahit istedi, ‘Şahit olarak Allah yeter’ dedim, sana razı oldu. Hakkını gönderebilmek için bir gemi bulmaya çok uğraştım, bulamadım. Onu sana emanet ediyorum.”",
+        "Odunu denize attı. Odun suda gözden kayboldu. Adam döndü ve memleketine gidecek bir gemi aramayı sürdürdü.",
+        "Alacaklı ise bir gün, belki malını getiren bir gemi gelmiştir diye kıyıya çıktı. Karşısına o odun çıktı. Onu ailesine yakacak olsun diye aldı. Onu kestiğinde içinden para ile mektup çıktı.",
+        "Bir süre sonra borçlu geldi. Yanında bin dinar getirmişti. “Vallahi, malını sana ulaştırmak için durmadan gemi aradım. Bu geldiğim gemiden önce hiçbirini bulamadım” dedi.",
+        "Alacaklı sordu: “Sen bana bir şey göndermiş miydin?”",
+        "“Sana söylüyorum, bundan önce gemi bulamadım” dedi.",
+        "Alacaklı, “Odunun içinde gönderdiğini Allah senin adına ulaştırdı” dedi. “Getirdiğin bin dinarı al ve gönül rahatlığıyla dön.”"
+      ],
+      "lesson": "Borçlu, odunu denize bıraktıktan sonra borcunu ödenmiş saymadı. Gemi aramaya devam etti ve bin dinarı bir kez daha getirdi. Alacaklı da kimsenin haberi olmayan bir parayı iki kez alabilecekken almadı.",
+      "audio": "https://yrift.github.io/ezan-kissalar/audio/denize-birakilan-borc.m4a",
+      "audioSeconds": 152
+    },
+    {
+      "id": "uc-adam-uc-dilek",
+      "title": "Üç Adam, Üç Dilek",
+      "hook": "Üçüne de istedikleri verildi. Sonra kapılarına bir yoksul geldi.",
+      "source": "Buhârî, Enbiyâ 51; Müslim, Zühd 10",
+      "paragraphs": [
+        "Hz. Peygamber (s.a.s.) İsrâiloğulları'ndan üç kişiyi anlattı. Biri alaca hastasıydı, biri keldi, biri kördü. Allah onları sınamak istedi ve onlara bir melek gönderdi.",
+        "Melek önce alaca hastasına geldi. “En çok neyi istersin?” diye sordu. Adam, “Güzel bir renk, güzel bir cilt ve insanların benden tiksinmesine sebep olan şu hâlin gitmesini” dedi. Melek onu sıvazladı. Hastalığı gitti. “Hangi malı en çok seversin?” diye sordu. Adam, “Deveyi” dedi. Ona gebe bir deve verildi. Melek, “Allah sana onu bereketli kılsın” dedi.",
+        "Sonra kele geldi. “En çok neyi istersin?” diye sordu. Adam, “Güzel bir saç ve insanların benden tiksinmesine sebep olan şu hâlin gitmesini” dedi. Melek onu sıvazladı. Saçı çıktı. “Hangi malı en çok seversin?” diye sordu. Adam, “Sığırı” dedi. Ona gebe bir inek verildi.",
+        "Sonra köre geldi. “En çok neyi istersin?” diye sordu. Adam, “Allah'ın bana gözümü geri vermesini ve insanları görmeyi” dedi. Melek onu sıvazladı. Gözü açıldı. “Hangi malı en çok seversin?” diye sordu. Adam, “Koyunu” dedi. Ona doğurgan bir koyun verildi.",
+        "Hayvanlar üredi. Birinin bir vadi dolusu devesi, ötekinin bir vadi dolusu sığırı, üçüncüsünün bir vadi dolusu koyunu oldu.",
+        "Sonra melek, alaca hastasına onun eski hâline bürünerek geldi. “Yoksul bir adamım” dedi. “Yolda kaldım. Bugün beni yerime ulaştıracak, önce Allah, sonra senden başka kimse yok. Sana bu güzel rengi, bu güzel cildi ve bu malı verenin adına senden bir deve istiyorum.”",
+        "Adam, “Üzerimde çok hak var” dedi.",
+        "Melek, “Seni tanıyor gibiyim” dedi. “Sen insanların tiksindiği bir alaca hastası değil miydin? Yoksul değil miydin de Allah sana vermedi mi?”",
+        "Adam, “Bu mal bana atalarımdan kaldı” dedi.",
+        "Melek, “Yalan söylüyorsan Allah seni eski hâline döndürsün” dedi.",
+        "Sonra kele onun eski hâline bürünerek geldi. Aynı şeyi söyledi. Kel de aynı cevabı verdi. Melek ona da, “Yalan söylüyorsan Allah seni eski hâline döndürsün” dedi.",
+        "Sonra köre onun eski hâline bürünerek geldi. “Yoksul bir adamım, yolda kaldım” dedi. “Sana gözünü geri verenin adına senden bir koyun istiyorum.”",
+        "Adam, “Ben kördüm, Allah bana gözümü geri verdi” dedi. “İstediğini al, istediğini bırak. Vallahi bugün Allah için aldığın hiçbir şeyde sana zorluk çıkarmam.”",
+        "Melek, “Malın sende kalsın” dedi. “Siz yalnızca sınandınız. Allah senden razı oldu, iki arkadaşına ise gazap etti.”"
+      ],
+      "lesson": "Üçü de aynı yerden başladı, üçüne de aynı soru soruldu. İkisi, malın nereden geldiğini inkâr etti. Üçüncüsü tek bir cümleyle hatırladı: “Ben kördüm.”",
+      "audio": "https://yrift.github.io/ezan-kissalar/audio/uc-adam-uc-dilek.m4a",
+      "audioSeconds": 214
+    },
+    {
+      "id": "altin-dolu-kup",
+      "title": "Altın Dolu Küp",
+      "hook": "İki adam hakeme gitti. İkisi de altını almak istemiyordu.",
+      "source": "Buhârî, Enbiyâ 54; Müslim, Akdiye 21",
+      "paragraphs": [
+        "Hz. Peygamber (s.a.s.) bir alışverişi anlattı.",
+        "Bir adam, bir başkasından bir arazi satın aldı. Aldığı yerde, içi altın dolu bir küp buldu.",
+        "Satıcıya gitti. “Altınını al” dedi. “Ben senden yalnızca araziyi satın aldım. Altın satın almadım.”",
+        "Satıcı kabul etmedi. “Ben sana araziyi içindekilerle birlikte sattım” dedi.",
+        "Anlaşamadılar ve aralarında hüküm vermesi için bir adama gittiler.",
+        "Adam sordu: “Çocuğunuz var mı?”",
+        "Biri, “Benim bir oğlum var” dedi. Öteki, “Benim bir kızım var” dedi.",
+        "Adam şöyle hükmetti: “Oğlanı kızla evlendirin. Bu altından ikisine harcayın ve sadaka verin.”"
+      ],
+      "lesson": "Anlaşmazlıkların çoğunda iki taraf da malı kendine ister. Burada ikisi de onu ötekine vermeye çalışıyordu. Hakemin işi, kimsenin sahiplenmediği altına bir yer bulmak oldu.",
+      "audio": "https://yrift.github.io/ezan-kissalar/audio/altin-dolu-kup.m4a",
+      "audioSeconds": 66
+    },
+    {
+      "id": "sabah-erken",
+      "title": "Sabah Erken",
+      "hook": "Bahçeye tek bir yoksul girmesin diye sabah erkenden yola çıktılar.",
+      "source": "Kalem sûresi, 17–33. âyetler",
+      "paragraphs": [
+        "Kur'an, bir bahçenin sahiplerini anlatır.",
+        "Sahipleri, sabah olunca ürünü mutlaka toplayacaklarına yemin ettiler. Yemin ederken hiçbir istisna yapmadılar; “inşallah” demediler.",
+        "Onlar uyurken Rablerinden gelen bir âfet bahçeyi sardı. Bahçe, sabaha kapkara kesilmiş olarak çıktı.",
+        "Sabah olunca birbirlerine seslendiler: “Ürünü toplayacaksanız ekininize erken gidin.”",
+        "Yola koyuldular. Yürürken aralarında fısıldaşıyorlardı: “Bugün orada yanınıza hiçbir yoksul sokulmasın.”",
+        "Yoksulları engellemeye güçleri yetermiş gibi erkenden gittiler.",
+        "Bahçeyi görünce önce, “Herhalde yolu şaşırdık” dediler. Sonra anladılar: “Hayır, biz mahrum bırakıldık.”",
+        "İçlerinde en ölçülü olanı konuştu: “Ben size, Rabbinizi tesbih etseydiniz ya, dememiş miydim?”",
+        "“Rabbimizi tesbih ederiz” dediler. “Gerçekten biz zalimlermişiz.”",
+        "Sonra dönüp birbirlerini suçlamaya başladılar. Ardından şöyle dediler: “Yazıklar olsun bize. Biz gerçekten azmıştık. Umulur ki Rabbimiz bize bunun yerine daha hayırlısını verir. Biz artık Rabbimize yöneliyoruz.”"
+      ],
+      "lesson": "Hesapları yoksulları bahçeye sokmamak üzerineydi. Bunun için erken kalktılar, fısıldaşarak yürüdüler. Hepsini kendilerine ayırmak istedikleri sabah, ayıracak bir şey bulamadılar.",
+      "audio": "https://yrift.github.io/ezan-kissalar/audio/sabah-erken.m4a",
+      "audioSeconds": 98
+    },
+    {
+      "id": "iki-bahce",
+      "title": "İki Bahçe",
+      "hook": "“Bunun yok olacağını hiç sanmıyorum” dedi ve bahçesine girdi.",
+      "source": "Kehf sûresi, 32–44. âyetler",
+      "paragraphs": [
+        "Kur'an iki adamı örnek verir.",
+        "Birine iki üzüm bağı verilmişti. Bağların çevresi hurma ağaçlarıyla sarılıydı, aralarında ekin yetişiyordu. İkisi de ürününü eksiksiz veriyordu. Ortalarından bir ırmak akıyordu.",
+        "Adamın bol ürünü vardı. Arkadaşıyla konuşurken ona, “Ben senden daha zenginim. Adamlarım da seninkilerden güçlü” dedi.",
+        "Sonra kendine yazık ederek bahçesine girdi. “Bunun yok olacağını hiç sanmıyorum” dedi. “Kıyametin kopacağını da sanmıyorum. Rabbime döndürülsem bile, orada bundan daha iyisini bulurum.”",
+        "Arkadaşı ona şöyle cevap verdi: “Seni topraktan, sonra bir damla sudan yaratan, sonra seni bir adam biçimine sokan Allah'ı inkâr mı ediyorsun? Ben ise şunu söylerim: O Allah benim Rabbimdir ve ben Rabbime hiç kimseyi ortak koşmam.”",
+        "“Bahçene girdiğinde, ‘Mâşâallah, güç yalnızca Allah'tandır’ deseydin ya” dedi. “Beni malca ve evlatça kendinden az görüyorsan da belki Rabbim bana senin bahçenden daha iyisini verir. Seninkine de gökten bir âfet gönderir, bahçen kaygan, çıplak bir toprağa döner. Ya da suyu yerin dibine çekilir, bir daha onu arayıp bulamazsın.”",
+        "Adamın bütün ürünü yok edildi. Bahçe çardaklarının üzerine yıkılmıştı. Adam, ona harcadıklarına yanarak ellerini ovuşturuyordu. “Keşke Rabbime hiç kimseyi ortak koşmasaydım” diyordu.",
+        "Allah'tan başka ona yardım edecek kimsesi yoktu. Kendi kendini de kurtaramadı."
+      ],
+      "lesson": "Arkadaşı ondan bahçesini küçültmesini ya da dağıtmasını istemedi. İstediği tek şey, bahçeye girerken söylenecek bir cümleydi: Bu, Allah'ın dilediğidir.",
+      "audio": "https://yrift.github.io/ezan-kissalar/audio/iki-bahce.m4a",
+      "audioSeconds": 125
+    },
+    {
+      "id": "karunun-hazinesi",
+      "title": "Karun'un Hazinesi",
+      "hook": "Hazinelerinin anahtarlarını güçlü bir topluluk bile zor taşırdı.",
+      "source": "Kasas sûresi, 76–83. âyetler",
+      "paragraphs": [
+        "Karun, Hz. Musa'nın kavmindendi. Ama onlara karşı azgınlık etti.",
+        "Allah ona öyle hazineler vermişti ki anahtarlarını taşımak güçlü bir topluluğa bile ağır gelirdi.",
+        "Kavmi ona şöyle dedi: “Şımarma. Allah şımaranları sevmez. Allah'ın sana verdiğiyle âhiret yurdunu ara. Dünyadaki payını da unutma. Allah sana nasıl iyilik ettiyse sen de iyilik et. Yeryüzünde bozgunculuk peşinde olma.”",
+        "Karun, “Bunlar bana ancak bende olan bir bilgi sayesinde verildi” dedi.",
+        "Kur'an burada sorar: Karun, kendisinden önce ondan daha güçlü ve daha çok mal biriktirmiş nice nesillerin helâk edildiğini bilmiyor muydu?",
+        "Bir gün, bütün ihtişamıyla kavminin karşısına çıktı.",
+        "Dünya hayatını isteyenler, “Keşke Karun'a verilenin bir benzeri bizim de olsaydı” dediler. “Gerçekten o çok talihli biri.”",
+        "Kendilerine ilim verilmiş olanlar ise, “Yazıklar olsun size” dediler. “İman edip iyi işler yapan için Allah'ın vereceği karşılık daha hayırlıdır. Ona da ancak sabredenler kavuşur.”",
+        "Sonunda Allah onu da evini de yerin dibine geçirdi. Allah'a karşı ona yardım edecek kimsesi yoktu. Kendini de savunamadı.",
+        "Daha dün onun yerinde olmayı isteyenler şöyle demeye başladı: “Demek ki Allah rızkı kullarından dilediğine bol verir, dilediğine kısar. Allah bize lütfetmeseydi bizi de yerin dibine geçirirdi.”"
+      ],
+      "lesson": "Kavmi Karun'dan malını bırakmasını istemedi. “Dünyadaki payını da unutma” dediler. İtiraz ettikleri şey mal değil, Karun'un şımarması ve bozgunculuğuydu. Karun'un cevabı ise malı kendi bilgisine bağlamak oldu.",
+      "audio": "https://yrift.github.io/ezan-kissalar/audio/karunun-hazinesi.m4a",
+      "audioSeconds": 117
+    },
+    {
+      "id": "baligin-karninda",
+      "title": "Balığın Karnında",
+      "hook": "Kura çekildi. Kaybeden o oldu.",
+      "source": "Sâffât sûresi, 139–148; Enbiyâ sûresi, 87–88; Yûnus sûresi, 98. âyet",
+      "paragraphs": [
+        "Hz. Yunus, Allah'ın gönderdiği peygamberlerden biriydi.",
+        "Bir gün öfkeyle çekip gitti. Kur'an, onun Allah'ın kendisini sıkıştırmayacağını sandığını söyler.",
+        "Yüklü bir gemiye bindi. Gemide kura çekildi ve kaybedenlerden biri o oldu.",
+        "Kendini kınayıp dururken onu bir balık yuttu.",
+        "Karanlıkların içinde şöyle seslendi: “Senden başka ilâh yoktur. Seni tenzih ederim. Gerçekten ben zalimlerden oldum.”",
+        "Allah onun duasını kabul etti ve onu o sıkıntıdan kurtardı. Kur'an bunun ardından şunu ekler: “İşte biz müminleri böyle kurtarırız.”",
+        "Bir başka âyet de şunu söyler: Eğer Allah'ı tesbih edenlerden olmasaydı, insanların diriltileceği güne kadar balığın karnında kalırdı.",
+        "Allah onu ıssız bir kıyıya çıkardı. Hastaydı. Allah, üzerine kabak türünden bir bitki bitirdi.",
+        "Allah onu yüz bin, hatta daha fazla insana peygamber olarak göndermişti. Onlar iman ettiler.",
+        "Kur'an, Yunus'un kavmini ayrıca anar: Yunus'un kavmi dışında, iman edip de imanı kendisine fayda veren bir şehir halkı olmadı. Onlar iman edince Allah, dünya hayatındaki rezillik azabını üzerlerinden kaldırdı ve onları bir süre daha yaşattı."
+      ],
+      "lesson": "Duasının sözlerinde açık bir istek yok. Yalnızca üç şey söyledi: Allah'ın birliğini, O'nun kusursuzluğunu ve kendi hatasını.",
+      "audio": "https://yrift.github.io/ezan-kissalar/audio/baligin-karninda.m4a",
+      "audioSeconds": 103
+    },
+    {
+      "id": "nehre-birakilan-bebek",
+      "title": "Nehre Bırakılan Bebek",
+      "hook": "Oğlu için korktuğunda onu nehre bırakması söylendi. Bıraktı.",
+      "source": "Kasas sûresi, 4–13; Tâhâ sûresi, 38–40. âyetler",
+      "paragraphs": [
+        "Firavun, ülkesinde bir topluluğu eziyordu. Onların erkek çocuklarını boğazlatıyor, kadınlarını sağ bırakıyordu.",
+        "O günlerde Hz. Musa doğdu.",
+        "Allah, Musa'nın annesine şöyle ilham etti: “Onu emzir. Başına bir şey gelmesinden korktuğunda onu nehre bırak. Korkma, üzülme. Biz onu sana geri vereceğiz ve onu peygamberlerden yapacağız.”",
+        "Anne, bebeği bir sandığa koydu ve sandığı nehre bıraktı. Nehir onu kıyıya attı.",
+        "Onu Firavun'un ailesi buldu. Kur'an burada şunu söyler: Onu, sonunda kendilerine düşman ve üzüntü kaynağı olacak birini almış oldular.",
+        "Firavun'un karısı, “Benim için de senin için de göz aydınlığı” dedi. “Onu öldürmeyin. Belki bize faydası dokunur ya da onu evlat ediniriz.” Ne yaptıklarının farkında değillerdi.",
+        "Musa'nın annesinin yüreği bomboş kaldı. Allah kalbini pekiştirmeseydi neredeyse her şeyi açığa vuracaktı.",
+        "Musa'nın kız kardeşine, “Onun izini sür” dedi. Kız, kimse fark etmeden onu uzaktan gözledi.",
+        "Allah, bebeğe sütannelerin hepsini önceden yasaklamıştı. Hiçbirini emmiyordu.",
+        "Kız kardeşi yanlarına gitti. “Size, onun bakımını sizin için üstlenecek ve ona iyi davranacak bir aile göstereyim mi?” dedi.",
+        "Böylece Allah onu annesine geri verdi. Gözü aydın olsun, üzülmesin ve Allah'ın vaadinin gerçek olduğunu bilsin diye."
+      ],
+      "lesson": "Ona verilen söz iki parçaydı: Oğlu geri gelecekti ve peygamber olacaktı. İkisi için de ondan istenen aynı şeydi: en çok korktuğu anda oğlunu nehre bırakmak.",
+      "audio": "https://yrift.github.io/ezan-kissalar/audio/nehre-birakilan-bebek.m4a",
+      "audioSeconds": 121
+    },
+    {
+      "id": "en-buyuk-put",
+      "title": "En Büyük Put",
+      "hook": "Putların hepsini kırdı. Yalnızca en büyüğüne dokunmadı.",
+      "source": "Enbiyâ sûresi, 51–70. âyetler",
+      "paragraphs": [
+        "Hz. İbrahim, babasına ve kavmine sordu: “Sizin şu bağlanıp durduğunuz heykeller nedir?”",
+        "“Biz atalarımızı bunlara tapar bulduk” dediler.",
+        "“Siz de atalarınız da apaçık bir yanılgı içindesiniz” dedi.",
+        "“Bize gerçeği mi getirdin, yoksa şaka mı ediyorsun?” diye sordular.",
+        "“Hayır” dedi. “Sizin Rabbiniz, göklerin ve yerin Rabbidir. Onları O yarattı. Ben de buna şahitlik edenlerdenim. Allah'a yemin ederim, siz arkanızı dönüp gittikten sonra putlarınıza bir oyun kuracağım.”",
+        "Onlar gidince putları paramparça etti. Yalnızca en büyüklerini bıraktı. Belki ona başvururlar diye.",
+        "Döndüklerinde, “Bunu ilâhlarımıza kim yaptı?” dediler. “Kim yaptıysa gerçekten zalimlerden biri.”",
+        "İçlerinden bazıları, “Onları diline dolayan bir genç duymuştuk” dedi. “Ona İbrahim deniyor.”",
+        "“Öyleyse onu insanların gözü önüne getirin, şahit olsunlar” dediler.",
+        "Sordular: “İbrahim, bunu ilâhlarımıza sen mi yaptın?”",
+        "“Hayır, bunu şu büyükleri yapmıştır” dedi. “Konuşabiliyorlarsa onlara sorun.”",
+        "Bir an kendilerine döndüler. Birbirlerine, “Asıl zalim olan sizsiniz” dediler.",
+        "Sonra yine eski düşüncelerine döndüler. “Sen de biliyorsun ki bunlar konuşmaz” dediler.",
+        "İbrahim, “Öyleyse Allah'ı bırakıp da size hiçbir faydası ve zararı dokunmayan şeylere mi tapıyorsunuz?” dedi. “Yazıklar olsun size de, Allah'ı bırakıp taptıklarınıza da. Hiç düşünmüyor musunuz?”",
+        "“Onu yakın” dediler. “Bir şey yapacaksanız ilâhlarınıza yardım edin.”",
+        "Allah ateşe şöyle buyurdu: “Ey ateş, İbrahim'e serin ve esenlik ol.”",
+        "Ona bir tuzak kurmak istediler. Allah ise asıl kaybedenleri onlar yaptı."
+      ],
+      "lesson": "İbrahim onlara putların konuşamadığını söylemedi. Bunu onlara söyletti. “Sen de biliyorsun ki bunlar konuşmaz” cümlesi, tartışmanın bittiği yerdi; gerisi ateşti.",
+      "audio": "https://yrift.github.io/ezan-kissalar/audio/en-buyuk-put.m4a",
+      "audioSeconds": 130
+    }
+  ]
 }
