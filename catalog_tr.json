@@ -2,6 +2,7 @@
   "stories": [
     {
       "id": "yari-yolda",
+      "motif": "road",
       "title": "Yarı Yolda",
       "hook": "Yüz kişiyi öldürmüştü. Tövbe etmek için yola çıktı ve yarı yolda öldü.",
       "source": "Buhârî, Enbiyâ 54; Müslim, Tevbe 46",
@@ -204,6 +205,7 @@
     },
     {
       "id": "denize-birakilan-borc",
+      "motif": "sea",
       "title": "Denize Bırakılan Borç",
       "hook": "Gemi bulamadı. Bin dinarı bir odunun içine koyup denize bıraktı.",
       "source": "Buhârî, Kefâlet 1",
@@ -413,6 +415,7 @@
     },
     {
       "id": "uc-adam-uc-dilek",
+      "motif": "charity",
       "title": "Üç Adam, Üç Dilek",
       "hook": "Üçüne de istedikleri verildi. Sonra kapılarına bir yoksul geldi.",
       "source": "Buhârî, Enbiyâ 51; Müslim, Zühd 10",
@@ -730,6 +733,7 @@
     },
     {
       "id": "altin-dolu-kup",
+      "motif": "treasure",
       "title": "Altın Dolu Küp",
       "hook": "İki adam hakeme gitti. İkisi de altını almak istemiyordu.",
       "source": "Buhârî, Enbiyâ 54; Müslim, Akdiye 21",
@@ -846,6 +850,7 @@
     },
     {
       "id": "sabah-erken",
+      "motif": "garden",
       "title": "Sabah Erken",
       "hook": "Bahçeye tek bir yoksul girmesin diye sabah erkenden yola çıktılar.",
       "source": "Kalem sûresi, 17–33. âyetler",
@@ -984,6 +989,7 @@
     },
     {
       "id": "iki-bahce",
+      "motif": "garden",
       "title": "İki Bahçe",
       "hook": "“Bunun yok olacağını hiç sanmıyorum” dedi ve bahçesine girdi.",
       "source": "Kehf sûresi, 32–44. âyetler",
@@ -1140,6 +1146,7 @@
     },
     {
       "id": "karunun-hazinesi",
+      "motif": "treasure",
       "title": "Karun'un Hazinesi",
       "hook": "Hazinelerinin anahtarlarını güçlü bir topluluk bile zor taşırdı.",
       "source": "Kasas sûresi, 76–83. âyetler",
@@ -1298,6 +1305,7 @@
     },
     {
       "id": "baligin-karninda",
+      "motif": "sea",
       "title": "Balığın Karnında",
       "hook": "Kura çekildi. Kaybeden o oldu.",
       "source": "Sâffât sûresi, 139–148; Enbiyâ sûresi, 87–88; Yûnus sûresi, 98. âyet",
@@ -1431,6 +1439,7 @@
     },
     {
       "id": "nehre-birakilan-bebek",
+      "motif": "cradle",
       "title": "Nehre Bırakılan Bebek",
       "hook": "Oğlu için korktuğunda onu nehre bırakması söylendi. Bıraktı.",
       "source": "Kasas sûresi, 4–13; Tâhâ sûresi, 38–40. âyetler",
@@ -1595,6 +1604,7 @@
     },
     {
       "id": "en-buyuk-put",
+      "motif": "fire",
       "title": "En Büyük Put",
       "hook": "Putların hepsini kırdı. Yalnızca en büyüğüne dokunmadı.",
       "source": "Enbiyâ sûresi, 51–70. âyetler",
@@ -1805,6 +1815,7 @@
     },
     {
       "id": "cureyc",
+      "motif": "mosque",
       "title": "Annesi Çağırdığında",
       "hook": "Namazdaydı. Annesi seslendi. Cevap vermedi.",
       "source": "Buhârî, Enbiyâ 48; Müslim, Birr 7, 8",
@@ -2036,6 +2047,7 @@
     },
     {
       "id": "yoldaki-dal",
+      "motif": "road",
       "title": "Yoldaki Dal",
       "hook": "Yolun üzerinde dikenli bir dal vardı. Onu kenara çekti.",
       "source": "Buhârî, Ezân 32; Müslim, Birr 127–129",
@@ -2119,6 +2131,7 @@
     },
     {
       "id": "bulutun-suladigi-bahce",
+      "motif": "cloud",
       "title": "Bulutun Suladığı Bahçe",
       "hook": "Bulutun içinden bir ses duydu: “Falancanın bahçesini sula.”",
       "source": "Müslim, Zühd 45",
@@ -2260,6 +2273,7 @@
     },
     {
       "id": "kardesini-ziyaret",
+      "motif": "road",
       "title": "Yoldaki Soru",
       "hook": "Yolda biri önüne çıktı ve sordu: “Nereye gidiyorsun?”",
       "source": "Müslim, Birr 38",
@@ -2350,6 +2364,7 @@
     },
     {
       "id": "borcluya-muhlet",
+      "motif": "heart",
       "title": "Darda Olana Süre Ver",
       "hook": "“Hiç iyilik yaptın mı?” diye sordular. “Hayır” dedi.",
       "source": "Buhârî, Büyû' 17, 18; Müslim, Müsâkât 26–31",
@@ -2450,6 +2465,7 @@
     },
     {
       "id": "bir-kap-sut",
+      "motif": "cup",
       "title": "Bir Kap Süt",
       "hook": "Açlıktan karnına taş bağladığı günlerdi. Önünde bir kap süt vardı ve ona, “Git, onları çağır” dendi.",
       "source": "Buhârî, Rikâk 17",
@@ -2751,6 +2767,7 @@
     },
     {
       "id": "sonen-kandil",
+      "motif": "lamp",
       "title": "Sönen Kandil",
       "hook": "Evde yalnızca çocukların yiyeceği vardı. Kandili söndürdüler ki misafir fark etmesin.",
       "source": "Buhârî, Menâkıbü'l-ensâr 10; Müslim, Eşribe 172; Haşr sûresi, 9. âyet",
@@ -2884,6 +2901,7 @@
     },
     {
       "id": "kullerimi-savurun",
+      "motif": "wind",
       "title": "Küllerimi Savurun",
       "hook": "Oğullarına vasiyet etti: “Öldüğümde beni yakın, külümü rüzgâra savurun.”",
       "source": "Buhârî, Enbiyâ 54; Müslim, Tevbe 24, 25",
@@ -2990,6 +3008,7 @@
     },
     {
       "id": "cocugun-rabbi",
+      "motif": "fire",
       "title": "Çocuğun Rabbi",
       "hook": "Kral onu öldüremedi. Sonunda çocuk ona nasıl öldüreceğini kendisi söyledi.",
       "source": "Müslim, Zühd 73; Bürûc sûresi, 4–8. âyetler",
@@ -3411,6 +3430,7 @@
     },
     {
       "id": "zemzem",
+      "motif": "well",
       "title": "İki Tepe Arasında",
       "hook": "“Bunu sana Allah mı emretti?” diye sordu. “Evet” dedi. “Öyleyse O bizi bırakmaz.”",
       "source": "Buhârî, Enbiyâ 9; İbrâhîm sûresi, 37. âyet",
@@ -3675,6 +3695,7 @@
     },
     {
       "id": "karincanin-sozu",
+      "motif": "leaf",
       "title": "Karıncanın Sözü",
       "hook": "Koca bir ordu geliyordu. Onu ilk fark eden bir karınca oldu.",
       "source": "Neml sûresi, 17–19. âyetler",
@@ -3758,6 +3779,7 @@
     },
     {
       "id": "hudhudun-haberi",
+      "motif": "letter",
       "title": "Hüdhüdün Haberi",
       "hook": "Kuşları yokladı. Biri eksikti. Döndüğünde kimsenin bilmediği bir haber getirdi.",
       "source": "Neml sûresi, 20–44. âyetler",
@@ -4004,6 +4026,7 @@
     },
     {
       "id": "mihraptaki-dua",
+      "motif": "mosque",
       "title": "Mihraptaki Dua",
       "hook": "Saçı ağarmıştı, karısı kısırdı. Yine de istedi.",
       "source": "Âl-i İmrân sûresi, 35–41; Meryem sûresi, 2–11. âyetler",
@@ -4182,6 +4205,7 @@
     },
     {
       "id": "dagdaki-ogul",
+      "motif": "mountain",
       "title": "Dağa Sığınan Oğul",
       "hook": "Gemi hazırdı. Oğlu binmedi; bir dağın kendisini koruyacağını söyledi.",
       "source": "Hûd sûresi, 36–48. âyetler",
@@ -4394,6 +4418,7 @@
     },
     {
       "id": "eyyubun-duasi",
+      "motif": "heart",
       "title": "Eyyüb'ün Duası",
       "hook": "Şikâyet etmedi. Yalnızca başına geleni söyledi.",
       "source": "Enbiyâ sûresi, 83–84; Sâd sûresi, 41–44. âyetler; Buhârî, Enbiyâ 20",
@@ -4531,6 +4556,7 @@
     },
     {
       "id": "ruyadaki-emir",
+      "motif": "star",
       "title": "Rüyadaki Emir",
       "hook": "Yıllarca beklediği oğluna gördüğü rüyayı anlattı. “Ne dersin?” diye sordu.",
       "source": "Sâffât sûresi, 99–111. âyetler",
@@ -4664,6 +4690,7 @@
     },
     {
       "id": "yuz-yil-sonra",
+      "motif": "time",
       "title": "Yüz Yıl Sonra",
       "hook": "“Ne kadar kaldın?” diye soruldu. “Bir gün, belki daha az” dedi.",
       "source": "Bakara sûresi, 259–260. âyetler",
@@ -4812,6 +4839,7 @@
     },
     {
       "id": "irmaktan-icmeyenler",
+      "motif": "water",
       "title": "Irmaktan İçmeyenler",
       "hook": "Susamışlardı ve önlerine bir ırmak çıktı. Komutan, “İçmeyin” dedi.",
       "source": "Bakara sûresi, 246–251. âyetler",
@@ -4996,6 +5024,7 @@
     },
     {
       "id": "iki-anne",
+      "motif": "balance",
       "title": "İki Anne, Bir Çocuk",
       "hook": "“Bana bir bıçak getirin” dedi. “Çocuğu ikiye böleceğim.”",
       "source": "Buhârî, Enbiyâ 40; Müslim, Akdiye 20",
@@ -5112,6 +5141,7 @@
     },
     {
       "id": "medyen-kuyusu",
+      "motif": "well",
       "title": "Medyen Kuyusu",
       "hook": "Kaçıyordu, yorgundu, kimseyi tanımıyordu. Kuyunun başında bekleyen iki kadın gördü.",
       "source": "Kasas sûresi, 22–28. âyetler",
@@ -5275,6 +5305,8 @@
     },
     {
       "id": "fil-ordusu",
+      "motif": "shield",
+      "addedAt": "2026-12-14",
       "title": "Fil Ordusu",
       "hook": "Koca bir fil ordusu Kâbe'yi yıkmaya geldi. Onları durduran, küçücük kuşlar oldu.",
       "source": "Fîl sûresi, 1–5. âyetler",
@@ -5411,6 +5443,8 @@
     },
     {
       "id": "sigirin-isareti",
+      "motif": "farm",
+      "addedAt": "2026-12-14",
       "title": "Sığırın İşareti",
       "hook": "Bir adam öldürülmüş, katil bulunamıyordu. Allah, kesilen bir sığırla gerçeği ortaya çıkardı.",
       "source": "Bakara sûresi, 67–73. âyetler",
@@ -5537,6 +5571,8 @@
     },
     {
       "id": "besikteki-bebek",
+      "motif": "cradle",
+      "addedAt": "2026-12-14",
       "title": "Beşikteki Bebek",
       "hook": "Annesine iftira attılar. Daha konuşamayacak kadar küçük bebek, kucakta dile gelip onu temize çıkardı.",
       "source": "Meryem sûresi, 16–34. âyetler",
@@ -5689,6 +5725,8 @@
     },
     {
       "id": "cumartesi-yasagi",
+      "motif": "sea",
+      "addedAt": "2026-12-14",
       "title": "Cumartesi Yasağı",
       "hook": "Kıyı kasabasında bir gün balık tutmak yasaktı. Tam o gün balıklar sürüyle su yüzüne çıkıyordu.",
       "source": "A'râf sûresi, 163–166. âyetler",
@@ -5809,6 +5847,8 @@
     },
     {
       "id": "kayadan-cikan-deve",
+      "motif": "mountain",
+      "addedAt": "2026-12-14",
       "title": "Kayadan Çıkan Deve",
       "hook": "Bir kavim mucize istedi. Önlerine bir deve çıktı. Ama onu kesmekten kendilerini alamadılar.",
       "source": "A'râf sûresi, 73–79; Şems sûresi, 11–15. âyetler",
